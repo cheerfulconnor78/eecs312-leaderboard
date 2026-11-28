@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:57:04.135948+00:00",
+  "updated_at": "2026-11-28T23:19:05.558805+00:00",
   "entries": [
     {
       "uniqname": "yaghofgm",
@@ -87,6 +87,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "johnspit",
+      "submitted_at": "2026-11-28T23:16:23.440287+00:00",
+      "library": "group3_poject",
+      "cell": "mult4x4_R4",
+      "dut_sha256": "12017e77ce87ade107dfe4f61644c498b3b316714cbcd78d0c753f7ebd81ad4b",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.919130452294184e-06,
+      "energy_per_operation_j": 5.919130452294184e-14,
+      "worst_output_settling_s": 6.320034860920778e-10,
+      "mos_gate_area_um2": 3.3552000000000017,
+      "mos_finger_count": 382.0,
+      "objective_ed2a": 7.932594825476645e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "menonsid",
       "submitted_at": "2026-11-28T19:29:43.685210+00:00",
       "library": "design_one",
@@ -117,23 +134,6 @@
       "mos_gate_area_um2": 3.1104000000000025,
       "mos_finger_count": 432.0,
       "objective_ed2a": 9.852182328305e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "johnspit",
-      "submitted_at": "2026-11-28T20:58:58.956948+00:00",
-      "library": "group3_poject",
-      "cell": "mult4x4_R3B",
-      "dut_sha256": "df8258c5dede0af1660db96c14fbb920826ae0ca8d06ecd25980593f5d9a3525",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 7.214727677496462e-06,
-      "energy_per_operation_j": 7.214727677496462e-14,
-      "worst_output_settling_s": 6.192460634880636e-10,
-      "mos_gate_area_um2": 3.945600000000003,
-      "mos_finger_count": 420.0,
-      "objective_ed2a": 1.0915898958125118e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
