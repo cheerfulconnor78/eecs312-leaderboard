@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:28:26.925633+00:00",
+  "updated_at": "2026-11-28T19:17:39.446972+00:00",
   "entries": [
     {
       "uniqname": "yaghofgm",
@@ -15,6 +15,23 @@
       "mos_gate_area_um2": 2.851200000000002,
       "mos_finger_count": 372.0,
       "objective_ed2a": 5.08709719773619e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
+      "uniqname": "vaibh",
+      "submitted_at": "2026-11-28T19:15:38.316940+00:00",
+      "library": "checkpoint_1",
+      "cell": "wallace",
+      "dut_sha256": "488f39737ef2e7e958567a87721977f5d59a0b609d720fa6beb9d0ee49525ab3",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 4.01716844033501e-06,
+      "energy_per_operation_j": 4.0171684403350103e-14,
+      "worst_output_settling_s": 6.22108868737146e-10,
+      "mos_gate_area_um2": 3.7152000000000003,
+      "mos_finger_count": 344.0,
+      "objective_ed2a": 5.776104283342945e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
@@ -66,23 +83,6 @@
       "mos_gate_area_um2": 3.312,
       "mos_finger_count": 456.0,
       "objective_ed2a": 7.655432411924264e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "vaibh",
-      "submitted_at": "2026-11-27T03:43:27.788521+00:00",
-      "library": "checkpoint_1",
-      "cell": "ripple_carry_transmission",
-      "dut_sha256": "480cd5fd475e115620426e8ae58363186bfe581ce07e66ce816c8ca4b91779d4",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 4.779702768511896e-06,
-      "energy_per_operation_j": 4.7797027685118963e-14,
-      "worst_output_settling_s": 7.277116672769805e-10,
-      "mos_gate_area_um2": 3.6287999999999987,
-      "mos_finger_count": 336.0,
-      "objective_ed2a": 9.185072721165992e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
