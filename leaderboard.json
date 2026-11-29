@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:04:48.350723+00:00",
+  "updated_at": "2026-11-29T16:09:23.176580+00:00",
   "entries": [
     {
       "uniqname": "yaghofgm",
@@ -54,18 +54,18 @@
     },
     {
       "uniqname": "menonsid",
-      "submitted_at": "2026-11-29T15:02:07.039591+00:00",
+      "submitted_at": "2026-11-29T16:06:53.376153+00:00",
       "library": "design_one",
       "cell": "DaddaMult_BASIC_TG_OPT",
-      "dut_sha256": "772f3b11da3e4aef3a955c1e867743d87148857cfe8f3c0d85a95a50e7774b6e",
+      "dut_sha256": "80a55f9f94820310a958ace5ef773bd4dafcb38926706a92ead82b57f724fe1a",
       "passed": 256,
       "total": 256,
-      "average_power_w": 5.835410690280979e-06,
-      "energy_per_operation_j": 5.83541069028098e-14,
-      "worst_output_settling_s": 6.152725667592376e-10,
-      "mos_gate_area_um2": 2.9952000000000023,
+      "average_power_w": 5.488993519183622e-06,
+      "energy_per_operation_j": 5.488993519183622e-14,
+      "worst_output_settling_s": 6.726160960673324e-10,
+      "mos_gate_area_um2": 2.764800000000002,
       "mos_finger_count": 368.0,
-      "objective_ed2a": 6.616561550394349e-32,
+      "objective_ed2a": 6.865796877688742e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
