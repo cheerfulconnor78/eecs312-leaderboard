@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T19:01:00.950431+00:00",
+  "updated_at": "2026-11-29T19:11:31.728067+00:00",
   "entries": [
     {
       "uniqname": "yaghofgm",
@@ -53,6 +53,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "rogerhui",
+      "submitted_at": "2026-11-29T19:08:47.742101+00:00",
+      "library": "multiplier",
+      "cell": "multi4X4_new",
+      "dut_sha256": "0a2a6c14d66612b09ec5a45d90bba0ec713e24751b382373ffcf3b23670e07d4",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.072315096553408e-06,
+      "energy_per_operation_j": 5.0723150965534085e-14,
+      "worst_output_settling_s": 6.335878649697318e-10,
+      "mos_gate_area_um2": 2.9376000000000015,
+      "mos_finger_count": 384.0,
+      "objective_ed2a": 5.981534132838158e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "vaibh",
       "submitted_at": "2026-11-29T04:29:08.209893+00:00",
       "library": "checkpoint_1",
@@ -66,23 +83,6 @@
       "mos_gate_area_um2": 3.78,
       "mos_finger_count": 350.0,
       "objective_ed2a": 6.209439442615398e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "rogerhui",
-      "submitted_at": "2026-11-29T17:13:53.573587+00:00",
-      "library": "multiplier",
-      "cell": "multi4X4_new",
-      "dut_sha256": "c0f88c5ebe361525a22e19f60378d30a370cf2cd31016bb1240a657a32694da0",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 4.631629416832074e-06,
-      "energy_per_operation_j": 4.6316294168320744e-14,
-      "worst_output_settling_s": 7.566343711006791e-10,
-      "mos_gate_area_um2": 2.707200000000002,
-      "mos_finger_count": 376.0,
-      "objective_ed2a": 7.178377220070281e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
