@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T03:46:24.974398+00:00",
+  "updated_at": "2026-11-29T04:31:14.111230+00:00",
   "entries": [
     {
       "uniqname": "yaghofgm",
@@ -20,18 +20,18 @@
     },
     {
       "uniqname": "vaibh",
-      "submitted_at": "2026-11-28T19:15:38.316940+00:00",
+      "submitted_at": "2026-11-29T04:29:08.209893+00:00",
       "library": "checkpoint_1",
       "cell": "wallace",
-      "dut_sha256": "488f39737ef2e7e958567a87721977f5d59a0b609d720fa6beb9d0ee49525ab3",
+      "dut_sha256": "70a4ea9ccc03fc61ee8b8345931b1efbd63359db8bd0f17d42e7e790054804b3",
       "passed": 256,
       "total": 256,
-      "average_power_w": 4.01716844033501e-06,
-      "energy_per_operation_j": 4.0171684403350103e-14,
-      "worst_output_settling_s": 6.22108868737146e-10,
-      "mos_gate_area_um2": 3.7152000000000003,
-      "mos_finger_count": 344.0,
-      "objective_ed2a": 5.776104283342945e-32,
+      "average_power_w": 4.246924275181269e-06,
+      "energy_per_operation_j": 4.24692427518127e-14,
+      "worst_output_settling_s": 6.219321953876132e-10,
+      "mos_gate_area_um2": 3.78,
+      "mos_finger_count": 350.0,
+      "objective_ed2a": 6.209439442615398e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
