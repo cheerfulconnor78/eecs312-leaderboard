@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:52:56.482485+00:00",
+  "updated_at": "2026-11-29T17:16:27.914522+00:00",
   "entries": [
     {
       "uniqname": "yaghofgm",
@@ -71,18 +71,18 @@
     },
     {
       "uniqname": "rogerhui",
-      "submitted_at": "2026-11-15T20:23:16.060416+00:00",
+      "submitted_at": "2026-11-29T17:13:53.573587+00:00",
       "library": "multiplier",
-      "cell": "multi4X4_mj",
-      "dut_sha256": "332dcbc141cc7229f67f66c877d9d2d384395f5b6a39033fc0a8a4c25a03ce47",
+      "cell": "multi4X4_new",
+      "dut_sha256": "c0f88c5ebe361525a22e19f60378d30a370cf2cd31016bb1240a657a32694da0",
       "passed": 256,
       "total": 256,
-      "average_power_w": 4.9800514535385545e-06,
-      "energy_per_operation_j": 4.9800514535385554e-14,
-      "worst_output_settling_s": 6.812755206126507e-10,
-      "mos_gate_area_um2": 3.312,
-      "mos_finger_count": 456.0,
-      "objective_ed2a": 7.655432411924264e-32,
+      "average_power_w": 4.631629416832074e-06,
+      "energy_per_operation_j": 4.6316294168320744e-14,
+      "worst_output_settling_s": 7.566343711006791e-10,
+      "mos_gate_area_um2": 2.707200000000002,
+      "mos_finger_count": 376.0,
+      "objective_ed2a": 7.178377220070281e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
