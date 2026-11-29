@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:30:01.708715+00:00",
+  "updated_at": "2026-11-29T00:49:08.007598+00:00",
   "entries": [
     {
       "uniqname": "yaghofgm",
@@ -117,6 +117,23 @@
       "mos_gate_area_um2": 3.1104000000000025,
       "mos_finger_count": 412.0,
       "objective_ed2a": 8.2192315591626e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
+      "uniqname": "ncmelp",
+      "submitted_at": "2026-11-29T00:45:58.179555+00:00",
+      "library": "design_one",
+      "cell": "DaddaMult_BASIC",
+      "dut_sha256": "c16acdb690ad9ea4451892062e5b26f7fbf4768df4e5d5d182f542c8604dd87a",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.616480838852522e-06,
+      "energy_per_operation_j": 5.6164808388525226e-14,
+      "worst_output_settling_s": 6.894974887047281e-10,
+      "mos_gate_area_um2": 3.283200000000003,
+      "mos_finger_count": 424.0,
+      "objective_ed2a": 8.766515360957741e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
