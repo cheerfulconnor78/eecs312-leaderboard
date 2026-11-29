@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:19:42.822312+00:00",
+  "updated_at": "2026-11-29T16:52:56.482485+00:00",
   "entries": [
     {
       "uniqname": "yaghofgm",
@@ -20,18 +20,18 @@
     },
     {
       "uniqname": "ncmelp",
-      "submitted_at": "2026-11-29T16:17:07.111574+00:00",
+      "submitted_at": "2026-11-29T16:50:27.668927+00:00",
       "library": "design_one",
       "cell": "DaddaMult_BASIC_TG_switch_inputs",
-      "dut_sha256": "8eb299a25b222a1643a4a817e5791384b620256e3db3ef8406202e7231be0e00",
+      "dut_sha256": "9fb8df69aa518cf777d8080a3e3405bfbdb257463a52333f2114f643e6a09eb7",
       "passed": 256,
       "total": 256,
-      "average_power_w": 5.578768074327801e-06,
-      "energy_per_operation_j": 5.578768074327801e-14,
-      "worst_output_settling_s": 6.156625545786245e-10,
-      "mos_gate_area_um2": 2.880000000000002,
+      "average_power_w": 5.4089433399507096e-06,
+      "energy_per_operation_j": 5.4089433399507095e-14,
+      "worst_output_settling_s": 6.156356826184621e-10,
+      "mos_gate_area_um2": 2.764800000000002,
       "mos_finger_count": 368.0,
-      "objective_ed2a": 6.089985725814898e-32,
+      "objective_ed2a": 5.6679201159475e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
