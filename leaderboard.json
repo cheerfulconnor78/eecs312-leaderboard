@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:03:11.336054+00:00",
+  "updated_at": "2026-11-30T23:36:44.684197+00:00",
   "entries": [
     {
       "uniqname": "hifan",
@@ -223,23 +223,6 @@
       "verified_by_ta": true
     },
     {
-      "uniqname": "yudana",
-      "submitted_at": "2026-11-12T22:05:28.301430+00:00",
-      "library": "project",
-      "cell": "Ripple_carry_mult",
-      "dut_sha256": "1a577e4d514bdbf3a22132c5a6a23ea4b89ea6669896da09896a6d1628cbc76a",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 5.392001717219693e-06,
-      "energy_per_operation_j": 5.392001717219693e-14,
-      "worst_output_settling_s": 9.2327425180151e-10,
-      "mos_gate_area_um2": 2.822400000000002,
-      "mos_finger_count": 392.0,
-      "objective_ed2a": 1.2972689804456298e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
       "uniqname": "adejman",
       "submitted_at": "2026-11-18T17:20:52.258723+00:00",
       "library": "multiplier_design3",
@@ -423,6 +406,23 @@
       "mos_gate_area_um2": 3.3984,
       "mos_finger_count": 472.0,
       "objective_ed2a": 3.146299565210687e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
+      "uniqname": "yudana",
+      "submitted_at": "2026-11-30T23:34:04.874890+00:00",
+      "library": "project",
+      "cell": "Ripple_carry_mult_v2",
+      "dut_sha256": "701b740ef8bd88bb21094e062494dc39cfb220499c207b4166eec74184de5e71",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 6.365567962065732e-06,
+      "energy_per_operation_j": 6.365567962065732e-14,
+      "worst_output_settling_s": 1.063489314115698e-09,
+      "mos_gate_area_um2": 4.636800000000002,
+      "mos_finger_count": 368.0,
+      "objective_ed2a": 3.3382724938067393e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
