@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:02:10.635659+00:00",
+  "updated_at": "2026-11-30T19:46:58.002931+00:00",
   "entries": [
     {
       "uniqname": "hifan",
@@ -122,18 +122,18 @@
     },
     {
       "uniqname": "johnspit",
-      "submitted_at": "2026-11-28T23:16:23.440287+00:00",
+      "submitted_at": "2026-11-30T19:44:05.573962+00:00",
       "library": "group3_poject",
-      "cell": "mult4x4_R4",
-      "dut_sha256": "12017e77ce87ade107dfe4f61644c498b3b316714cbcd78d0c753f7ebd81ad4b",
+      "cell": "mult4x4_R4b",
+      "dut_sha256": "3ddf797bee8392ffc6d329d202f84cdd2308f6bb7a0496e665f32e3d9e3f9dae",
       "passed": 256,
       "total": 256,
-      "average_power_w": 5.919130452294184e-06,
-      "energy_per_operation_j": 5.919130452294184e-14,
-      "worst_output_settling_s": 6.320034860920778e-10,
-      "mos_gate_area_um2": 3.3552000000000017,
+      "average_power_w": 5.823365030352943e-06,
+      "energy_per_operation_j": 5.823365030352944e-14,
+      "worst_output_settling_s": 6.321973989413498e-10,
+      "mos_gate_area_um2": 3.2688000000000024,
       "mos_finger_count": 382.0,
-      "objective_ed2a": 7.932594825476645e-32,
+      "objective_ed2a": 7.607952156440257e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
