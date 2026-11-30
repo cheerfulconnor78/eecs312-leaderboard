@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T04:06:40.670810+00:00",
+  "updated_at": "2026-11-30T04:09:21.453092+00:00",
   "entries": [
     {
       "uniqname": "rogerhui",
@@ -37,18 +37,18 @@
     },
     {
       "uniqname": "ncmelp",
-      "submitted_at": "2026-11-30T03:29:22.237060+00:00",
+      "submitted_at": "2026-11-30T04:07:01.106816+00:00",
       "library": "design_one",
       "cell": "DaddaMult_BASIC_TG_Nand",
-      "dut_sha256": "d7fe6b987fe6e532a6e8722272133c7ca068045858adfae1f3514d2f715c5410",
+      "dut_sha256": "28707f6228893c2b0ab3420db074ea0c3d79dfa60b3c0e5ee53d877c4c92783a",
       "passed": 256,
       "total": 256,
-      "average_power_w": 5.168011585867644e-06,
-      "energy_per_operation_j": 5.1680115858676445e-14,
-      "worst_output_settling_s": 5.996802873848813e-10,
-      "mos_gate_area_um2": 2.649600000000002,
+      "average_power_w": 5.201092488247109e-06,
+      "energy_per_operation_j": 5.201092488247109e-14,
+      "worst_output_settling_s": 5.976615755808353e-10,
+      "mos_gate_area_um2": 2.7216000000000022,
       "mos_finger_count": 316.0,
-      "objective_ed2a": 4.924286806378512e-32,
+      "objective_ed2a": 5.056261697886155e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
