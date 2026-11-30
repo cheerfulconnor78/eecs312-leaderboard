@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T04:49:12.428636+00:00",
+  "updated_at": "2026-11-30T07:46:44.509430+00:00",
   "entries": [
     {
       "uniqname": "menonsid",
@@ -695,6 +695,23 @@
       "mos_gate_area_um2": 12.787200000000006,
       "mos_finger_count": 336.0,
       "objective_ed2a": 1.6151125893960915e-30,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
+      "uniqname": "pvilayan",
+      "submitted_at": "2026-11-30T07:43:15.969649+00:00",
+      "library": "multiplier_design2",
+      "cell": "multiplier_design2_top",
+      "dut_sha256": "d7e41c54e390e12beed848b325b16e01c22d694f9a559994a85d24582c9a8c70",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 2.1102254945831745e-05,
+      "energy_per_operation_j": 2.1102254945831747e-13,
+      "worst_output_settling_s": 6.141001469419524e-10,
+      "mos_gate_area_um2": 21.2328,
+      "mos_finger_count": 472.0,
+      "objective_ed2a": 1.6897191933976065e-30,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
