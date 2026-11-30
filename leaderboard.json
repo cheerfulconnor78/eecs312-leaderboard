@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:39:21.128557+00:00",
+  "updated_at": "2026-11-30T22:44:51.221451+00:00",
   "entries": [
     {
       "uniqname": "hifan",
@@ -291,6 +291,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "lmalmros",
+      "submitted_at": "2026-11-30T22:41:43.999005+00:00",
+      "library": "checkpoint3RippleMirror",
+      "cell": "mulitplier",
+      "dut_sha256": "287b3c593388d16d4528f57e54f58a5b811a37371737bf8365f04b382d0af0a6",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.728344022089538e-06,
+      "energy_per_operation_j": 5.728344022089538e-14,
+      "worst_output_settling_s": 9.303506862515303e-10,
+      "mos_gate_area_um2": 3.6,
+      "mos_finger_count": 392.0,
+      "objective_ed2a": 1.7849454886648959e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "gvu",
       "submitted_at": "2026-11-11T03:11:21.180630+00:00",
       "library": "MULT_4x4",
@@ -491,23 +508,6 @@
       "mos_gate_area_um2": 12.182400000000008,
       "mos_finger_count": 376.0,
       "objective_ed2a": 5.780453064410625e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "lmalmros",
-      "submitted_at": "2026-11-30T21:36:20.454574+00:00",
-      "library": "checkpoint3RippleMirror",
-      "cell": "multiplier_TB",
-      "dut_sha256": "ddc7bd0d983d5427dcd7d009437b836bf03e431026799b3dc570e92112f8da29",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 8.163390231451942e-06,
-      "energy_per_operation_j": 8.163390231451943e-14,
-      "worst_output_settling_s": 9.831173610716469e-10,
-      "mos_gate_area_um2": 7.516800000000001,
-      "mos_finger_count": 392.0,
-      "objective_ed2a": 5.930813718338289e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
