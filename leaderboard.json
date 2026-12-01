@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:44:50.204341+00:00",
+  "updated_at": "2026-12-01T18:16:20.841359+00:00",
   "entries": [
     {
       "uniqname": "hifan",
@@ -32,6 +32,23 @@
       "mos_gate_area_um2": 2.3904000000000014,
       "mos_finger_count": 302.0,
       "objective_ed2a": 2.78255418092947e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
+      "uniqname": "ncmelp",
+      "submitted_at": "2026-12-01T18:14:19.731458+00:00",
+      "library": "design_one",
+      "cell": "DaddaMult_BASIC_TG_OPT_121",
+      "dut_sha256": "10a8f0817acb00046d22778a32bd1f5b1619da5c204c8e3c79c0630432d8fca3",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 4.886554082928058e-06,
+      "energy_per_operation_j": 4.886554082928058e-14,
+      "worst_output_settling_s": 5.970870727211269e-10,
+      "mos_gate_area_um2": 2.3616000000000015,
+      "mos_finger_count": 308.0,
+      "objective_ed2a": 4.114190405316106e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
@@ -83,23 +100,6 @@
       "mos_gate_area_um2": 2.851200000000002,
       "mos_finger_count": 372.0,
       "objective_ed2a": 5.08709719773619e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "ncmelp",
-      "submitted_at": "2026-12-01T16:42:51.803193+00:00",
-      "library": "design_one",
-      "cell": "DaddaMult_BASIC_TG_OPT_121",
-      "dut_sha256": "d6bf678d920fa7e65fa810bd560163e56a8469d2b1a94c55704092cd3b7eb9f6",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 4.822712220630262e-06,
-      "energy_per_operation_j": 4.822712220630263e-14,
-      "worst_output_settling_s": 7.029649146437572e-10,
-      "mos_gate_area_um2": 2.476800000000002,
-      "mos_finger_count": 308.0,
-      "objective_ed2a": 5.902684707999795e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
