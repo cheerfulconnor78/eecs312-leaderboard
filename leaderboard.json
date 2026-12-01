@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:44:55.134090+00:00",
+  "updated_at": "2026-12-01T00:14:45.774228+00:00",
   "entries": [
     {
       "uniqname": "hifan",
@@ -321,6 +321,23 @@
       "mos_gate_area_um2": 3.283199999999999,
       "mos_finger_count": 304.0,
       "objective_ed2a": 2.1122486671958967e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
+      "uniqname": "angmale",
+      "submitted_at": "2026-12-01T00:11:13.193897+00:00",
+      "library": "project",
+      "cell": "Carry_save_mult",
+      "dut_sha256": "f298a4916430e42d4f3330d68fbdbdec8ae11172d9f7571b44466fc0f2006808",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.71328211002666e-06,
+      "energy_per_operation_j": 5.71328211002666e-14,
+      "worst_output_settling_s": 8.985258551414988e-10,
+      "mos_gate_area_um2": 4.636800000000002,
+      "mos_finger_count": 368.0,
+      "objective_ed2a": 2.1387754475525737e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
