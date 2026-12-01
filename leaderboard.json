@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:48:27.291892+00:00",
+  "updated_at": "2026-12-01T19:01:40.671392+00:00",
   "entries": [
     {
       "uniqname": "hifan",
@@ -173,18 +173,18 @@
     },
     {
       "uniqname": "kuobenji",
-      "submitted_at": "2026-11-29T01:45:37.120999+00:00",
+      "submitted_at": "2026-12-01T18:59:21.942045+00:00",
       "library": "finalProject",
-      "cell": "CSM",
-      "dut_sha256": "1b9b0591b4b90097d1d9d1ae7677b1c07a8b00ad8ad672cbfd9c10fcf621293a",
+      "cell": "CSM_with_TGFA",
+      "dut_sha256": "140e8ca29641c22f1046b92dd4833c2645751964794f7b7b6ec1e19d9c6fc9c4",
       "passed": 256,
       "total": 256,
-      "average_power_w": 5.629049579050079e-06,
-      "energy_per_operation_j": 5.6290495790500794e-14,
-      "worst_output_settling_s": 6.457013506616001e-10,
-      "mos_gate_area_um2": 3.9744000000000015,
-      "mos_finger_count": 368.0,
-      "objective_ed2a": 9.327602661742457e-32,
+      "average_power_w": 5.243185493851829e-06,
+      "energy_per_operation_j": 5.2431854938518287e-14,
+      "worst_output_settling_s": 7.736190346239261e-10,
+      "mos_gate_area_um2": 2.5704000000000007,
+      "mos_finger_count": 336.0,
+      "objective_ed2a": 8.065851626347842e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
