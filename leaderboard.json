@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:30:48.437897+00:00",
+  "updated_at": "2026-12-01T20:01:34.208421+00:00",
   "entries": [
     {
       "uniqname": "hifan",
@@ -37,18 +37,18 @@
     },
     {
       "uniqname": "ncmelp",
-      "submitted_at": "2026-12-01T19:28:47.140263+00:00",
+      "submitted_at": "2026-12-01T19:59:28.941752+00:00",
       "library": "design_one",
-      "cell": "DaddaMult_BASIC_TG_OPT_121_inv",
-      "dut_sha256": "e196cfb5c97d29b1ffa57cee1751d622ebdc21069bbdee6eece54c1330041cf5",
+      "cell": "DaddaMult_BASIC_TG_OPT_121",
+      "dut_sha256": "a21ecef9a628c8d4087499f12c566b44f644b3828ef04dc9f9909ab66d2be273",
       "passed": 256,
       "total": 256,
-      "average_power_w": 4.831138887173772e-06,
-      "energy_per_operation_j": 4.831138887173772e-14,
-      "worst_output_settling_s": 5.6616534789763e-10,
-      "mos_gate_area_um2": 2.4048000000000016,
-      "mos_finger_count": 302.0,
-      "objective_ed2a": 3.724046163820184e-32,
+      "average_power_w": 4.894401340787044e-06,
+      "energy_per_operation_j": 4.894401340787045e-14,
+      "worst_output_settling_s": 5.665025014738667e-10,
+      "mos_gate_area_um2": 2.4480000000000013,
+      "mos_finger_count": 308.0,
+      "objective_ed2a": 3.8451621252710765e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
