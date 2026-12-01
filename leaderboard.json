@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:53:51.167194+00:00",
+  "updated_at": "2026-12-01T10:17:56.722723+00:00",
   "entries": [
     {
       "uniqname": "hifan",
@@ -270,6 +270,23 @@
       "mos_gate_area_um2": 3.369600000000003,
       "mos_finger_count": 392.0,
       "objective_ed2a": 1.247111298012871e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
+      "uniqname": "venkiyer",
+      "submitted_at": "2026-12-01T10:15:36.371966+00:00",
+      "library": "mult312_mine",
+      "cell": "mult4_d3_submit",
+      "dut_sha256": "fddd18fa19620cda7092c6e66442f8095dac1909e006167365585d9e99f7efd6",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 7.635868691280976e-06,
+      "energy_per_operation_j": 7.635868691280976e-14,
+      "worst_output_settling_s": 5.078985475792926e-10,
+      "mos_gate_area_um2": 7.293599999999997,
+      "mos_finger_count": 346.0,
+      "objective_ed2a": 1.4366611080398091e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
