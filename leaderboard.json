@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T03:33:45.128776+00:00",
+  "updated_at": "2026-12-01T03:45:29.235470+00:00",
   "entries": [
     {
       "uniqname": "hifan",
@@ -138,6 +138,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "saulro",
+      "submitted_at": "2026-12-01T03:43:02.722000+00:00",
+      "library": "finalProject",
+      "cell": "CSM_with_design_2",
+      "dut_sha256": "5d0adb32191f3a48f34023874c8f0ae6682189b62fbd02a19a3635e6b9edff3b",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 4.931716128412567e-06,
+      "energy_per_operation_j": 4.931716128412567e-14,
+      "worst_output_settling_s": 7.675399412224213e-10,
+      "mos_gate_area_um2": 2.743200000000002,
+      "mos_finger_count": 368.0,
+      "objective_ed2a": 7.969985140170111e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "umichlsk",
       "submitted_at": "2026-12-01T03:13:58.735511+00:00",
       "library": "project_design_2",
@@ -236,23 +253,6 @@
       "mos_gate_area_um2": 4.718399999999999,
       "mos_finger_count": 378.0,
       "objective_ed2a": 1.1957425723649132e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "saulro",
-      "submitted_at": "2026-11-26T01:01:45.201891+00:00",
-      "library": "finalProject",
-      "cell": "RCAM_change_size",
-      "dut_sha256": "b6629d4f6549815662ee2685ae5ac9a5725de7cfdbbbcd36c1db093a208c0cea",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 5.4216558308863405e-06,
-      "energy_per_operation_j": 5.421655830886341e-14,
-      "worst_output_settling_s": 9.134392816117807e-10,
-      "mos_gate_area_um2": 2.7432000000000025,
-      "mos_finger_count": 368.0,
-      "objective_ed2a": 1.2409342897177452e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
