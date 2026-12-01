@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T01:13:13.051105+00:00",
+  "updated_at": "2026-12-01T02:28:48.464367+00:00",
   "entries": [
     {
       "uniqname": "hifan",
@@ -240,6 +240,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "jriordan",
+      "submitted_at": "2026-12-01T02:26:10.352009+00:00",
+      "library": "Design_3",
+      "cell": "MULT4X4",
+      "dut_sha256": "0f233be16f0cbebc88c3d81473f8f15c84d4fb731c3134d8a6549260d2c6d27a",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 6.428359854242828e-06,
+      "energy_per_operation_j": 6.428359854242828e-14,
+      "worst_output_settling_s": 7.587755740898329e-10,
+      "mos_gate_area_um2": 3.369600000000003,
+      "mos_finger_count": 392.0,
+      "objective_ed2a": 1.247111298012871e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "umichlsk",
       "submitted_at": "2026-11-29T01:13:43.485494+00:00",
       "library": "project_design_2",
@@ -287,23 +304,6 @@
       "mos_gate_area_um2": 3.1104000000000025,
       "mos_finger_count": 432.0,
       "objective_ed2a": 1.710686152985227e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "jriordan",
-      "submitted_at": "2026-11-24T06:08:24.283813+00:00",
-      "library": "Design_2",
-      "cell": "MULT4X4",
-      "dut_sha256": "d5ce55a4c7ff65d8a63568e8b32a15bde1cbd6ca4aafea8dbe96ec5392980957",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 6.968406146428953e-06,
-      "energy_per_operation_j": 6.968406146428953e-14,
-      "worst_output_settling_s": 7.757953617968131e-10,
-      "mos_gate_area_um2": 4.176000000000001,
-      "mos_finger_count": 456.0,
-      "objective_ed2a": 1.7514119262074727e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
