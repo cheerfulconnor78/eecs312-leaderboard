@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:58:23.486725+00:00",
+  "updated_at": "2026-12-02T00:20:18.221431+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -122,18 +122,18 @@
     },
     {
       "uniqname": "umichlsk",
-      "submitted_at": "2026-12-01T23:37:11.077957+00:00",
+      "submitted_at": "2026-12-02T00:17:55.489490+00:00",
       "library": "project_design_2",
       "cell": "carry_save_test",
-      "dut_sha256": "a8e53dbca5de8a2d08a37b8d158351069552126774fe35aeb5a6815d6d929c95",
+      "dut_sha256": "eb95f065f2f39ac232aa62979997cbdba9eac973d3f7783be91e6b624e9699b1",
       "passed": 256,
       "total": 256,
-      "average_power_w": 5.1391287685209285e-06,
-      "energy_per_operation_j": 5.139128768520929e-14,
-      "worst_output_settling_s": 6.314520040864039e-10,
-      "mos_gate_area_um2": 2.9754000000000023,
+      "average_power_w": 4.948438743764395e-06,
+      "energy_per_operation_j": 4.948438743764395e-14,
+      "worst_output_settling_s": 6.314782178167336e-10,
+      "mos_gate_area_um2": 2.7864000000000018,
       "mos_finger_count": 352.0,
-      "objective_ed2a": 6.096990948445838e-32,
+      "objective_ed2a": 5.498299708253034e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
