@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:58:21.071574+00:00",
+  "updated_at": "2026-12-02T20:26:54.385353+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -2697,6 +2697,23 @@
           "submitted_at": "2026-11-11T22:38:56.331159+00:00"
         }
       }
+    },
+    {
+      "uniqname": "isamaya",
+      "submitted_at": "2026-12-02T20:23:37.578300+00:00",
+      "library": "Checkpoint2",
+      "cell": "CarrySave_Mult",
+      "dut_sha256": "939476e8632d55ee6ef8439fbdc192ddcdcf6c96a18ca8b74db60af13c9b7fc3",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 9.905605193085445e-06,
+      "energy_per_operation_j": 9.905605193085446e-14,
+      "worst_output_settling_s": 8.286687241096999e-10,
+      "mos_gate_area_um2": 9.964800000000002,
+      "mos_finger_count": 448.0,
+      "objective_ed2a": 6.778155011816289e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
     },
     {
       "uniqname": "nklug",
