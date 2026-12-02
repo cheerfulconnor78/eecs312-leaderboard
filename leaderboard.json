@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:48:28.953973+00:00",
+  "updated_at": "2026-12-02T18:03:48.762160+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -189,6 +189,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "yoonseok",
+      "submitted_at": "2026-12-02T18:01:05.943181+00:00",
+      "library": "FinalProject",
+      "cell": "DaddaTreeMultiplier_v2",
+      "dut_sha256": "19485cbebfd6f03399913ea028b169675ff5a80957bcf20de58385272f13b650",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.373114326395668e-06,
+      "energy_per_operation_j": 5.3731143263956675e-14,
+      "worst_output_settling_s": 6.448666596632842e-10,
+      "mos_gate_area_um2": 2.8656000000000024,
+      "mos_finger_count": 382.0,
+      "objective_ed2a": 6.402970454887294e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "vaibh",
       "submitted_at": "2026-11-30T04:04:12.476563+00:00",
       "library": "checkpoint_1",
@@ -355,23 +372,6 @@
       "mos_gate_area_um2": 3.369600000000003,
       "mos_finger_count": 392.0,
       "objective_ed2a": 1.247111298012871e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "yoonseok",
-      "submitted_at": "2026-12-02T08:15:22.487726+00:00",
-      "library": "FinalProject",
-      "cell": "DaddaTreeMultiplier",
-      "dut_sha256": "1531716e208b5a3421e80ff6f4227f8313573e08ee447ea819bd17acc6ebf28f",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 6.5118936485791614e-06,
-      "energy_per_operation_j": 6.511893648579162e-14,
-      "worst_output_settling_s": 6.956950174431617e-10,
-      "mos_gate_area_um2": 4.363199999999998,
-      "mos_finger_count": 404.0,
-      "objective_ed2a": 1.3751504193870654e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
