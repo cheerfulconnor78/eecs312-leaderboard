@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:36:29.752009+00:00",
+  "updated_at": "2026-12-02T22:47:36.213443+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -1510,6 +1510,23 @@
       }
     },
     {
+      "uniqname": "lmalmros",
+      "submitted_at": "2026-12-02T22:44:45.804518+00:00",
+      "library": "checkpoint3RippleMirror",
+      "cell": "mulitplier",
+      "dut_sha256": "287b3c593388d16d4528f57e54f58a5b811a37371737bf8365f04b382d0af0a6",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.728344022089538e-06,
+      "energy_per_operation_j": 5.728344022089538e-14,
+      "worst_output_settling_s": 9.303506862515303e-10,
+      "mos_gate_area_um2": 3.6,
+      "mos_finger_count": 392.0,
+      "objective_ed2a": 1.7849454886648959e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "vktruong",
       "submitted_at": "2026-12-02T21:50:56.749359+00:00",
       "library": "mult2",
@@ -1760,23 +1777,6 @@
           "submitted_at": "2026-12-02T02:35:13.550800+00:00"
         }
       }
-    },
-    {
-      "uniqname": "lmalmros",
-      "submitted_at": "2026-12-02T22:10:55.359264+00:00",
-      "library": "checkpoint3RippleMirror",
-      "cell": "mulitplier",
-      "dut_sha256": "4c05ba1a8d72f5a73713271507764d1daa2abeab3c9c2f977ee4fa820d20ded5",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 9.570554438044185e-06,
-      "energy_per_operation_j": 9.570554438044185e-14,
-      "worst_output_settling_s": 6.971230307431591e-10,
-      "mos_gate_area_um2": 5.263200000000004,
-      "mos_finger_count": 420.0,
-      "objective_ed2a": 2.4479685427587833e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
     },
     {
       "uniqname": "liqianli",
