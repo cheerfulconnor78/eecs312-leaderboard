@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:38:39.431286+00:00",
+  "updated_at": "2026-12-02T02:48:42.398979+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -151,23 +151,6 @@
       "mos_gate_area_um2": 2.723400000000002,
       "mos_finger_count": 352.0,
       "objective_ed2a": 5.303613272612697e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "angmale",
-      "submitted_at": "2026-12-01T01:10:36.175837+00:00",
-      "library": "project",
-      "cell": "Carry_save_mult",
-      "dut_sha256": "341e3ce38be7c329b563b35e44eaac53fff3c7551e72579a6760139fad1bf9be",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 4.522427753258102e-06,
-      "energy_per_operation_j": 4.522427753258102e-14,
-      "worst_output_settling_s": 7.286613194536525e-10,
-      "mos_gate_area_um2": 2.649600000000002,
-      "mos_finger_count": 368.0,
-      "objective_ed2a": 6.362142386321613e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
@@ -355,6 +338,23 @@
       "mos_gate_area_um2": 3.6,
       "mos_finger_count": 392.0,
       "objective_ed2a": 1.7849454886648959e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
+      "uniqname": "angmale",
+      "submitted_at": "2026-12-02T02:45:46.972689+00:00",
+      "library": "project",
+      "cell": "Ripple_carry_mult_v2_NAND",
+      "dut_sha256": "a604fa96f7af17a87c330762f9cb6fff2a17235833b5976792f6acbb376fd60e",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 4.65566156349452e-06,
+      "energy_per_operation_j": 4.6556615634945197e-14,
+      "worst_output_settling_s": 1.2746125924266077e-09,
+      "mos_gate_area_um2": 2.419200000000002,
+      "mos_finger_count": 336.0,
+      "objective_ed2a": 1.8298251215030994e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
