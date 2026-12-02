@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:23:51.951234+00:00",
+  "updated_at": "2026-12-02T19:27:45.572334+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -496,18 +496,18 @@
     },
     {
       "uniqname": "jfwoods",
-      "submitted_at": "2026-12-02T18:16:48.985400+00:00",
+      "submitted_at": "2026-12-02T19:25:08.545119+00:00",
       "library": "project",
       "cell": "mult4_CSh",
-      "dut_sha256": "4d832c7112e42c6433b08c59c2f058af78155d740d16e1883fba7fd13e6eb422",
+      "dut_sha256": "ec6cb6a15a2e9719b2a29b9f122c125b538f127d91ab821ddd2f10cca525f0f6",
       "passed": 256,
       "total": 256,
-      "average_power_w": 9.463784048146642e-06,
-      "energy_per_operation_j": 9.463784048146643e-14,
-      "worst_output_settling_s": 5.598700779278298e-10,
+      "average_power_w": 9.038316879418503e-06,
+      "energy_per_operation_j": 9.038316879418505e-14,
+      "worst_output_settling_s": 5.403679378825626e-10,
       "mos_gate_area_um2": 8.650800000000004,
       "mos_finger_count": 384.0,
-      "objective_ed2a": 2.566230179140107e-31,
+      "objective_ed2a": 2.2830897301476847e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
