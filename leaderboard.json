@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T03:12:18.304801+00:00",
+  "updated_at": "2026-12-02T03:14:12.875195+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -274,6 +274,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "reidcoop",
+      "submitted_at": "2026-12-02T03:11:30.574354+00:00",
+      "library": "checkpoint_1",
+      "cell": "wallace_v2",
+      "dut_sha256": "f062f04b61d34a996883b7f3aaee7f2517036dd59212971b2fb407ab8429877f",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 4.4506854582693e-06,
+      "energy_per_operation_j": 4.4506854582693e-14,
+      "worst_output_settling_s": 7.323680538614961e-10,
+      "mos_gate_area_um2": 5.097600000000006,
+      "mos_finger_count": 352.0,
+      "objective_ed2a": 1.21689033193067e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "jriordan",
       "submitted_at": "2026-12-01T02:26:10.352009+00:00",
       "library": "Design_3",
@@ -372,23 +389,6 @@
       "mos_gate_area_um2": 4.406400000000002,
       "mos_finger_count": 392.0,
       "objective_ed2a": 2.0330490324185625e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "reidcoop",
-      "submitted_at": "2026-11-28T16:26:34.756770+00:00",
-      "library": "checkpoint_1",
-      "cell": "wallace",
-      "dut_sha256": "6b174eef0a6e813b94c5a56d60146c944dbd08d9b4b840b45ba5dcc99d171b96",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 3.337276668026307e-06,
-      "energy_per_operation_j": 3.337276668026307e-14,
-      "worst_output_settling_s": 1.38844201358588e-09,
-      "mos_gate_area_um2": 3.283199999999999,
-      "mos_finger_count": 304.0,
-      "objective_ed2a": 2.1122486671958967e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
