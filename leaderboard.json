@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:53:14.718031+00:00",
+  "updated_at": "2026-12-02T22:00:28.771945+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -824,70 +824,20 @@
     },
     {
       "uniqname": "ethancon",
-      "submitted_at": "2026-12-01T19:06:10.760791+00:00",
+      "submitted_at": "2026-12-02T21:58:03.252142+00:00",
       "library": "checkpoint3Dadda",
-      "cell": "multiplier",
-      "dut_sha256": "9c431aa70ad32ebd3528c954470149ef1c2ebf5b26edc76768dae552319452ab",
+      "cell": "multiplier_TB",
+      "dut_sha256": "e4fa6d29d779cc3de81c7829497cf5df3c7ec7310dee2b7ccc5d611dbe98bab4",
       "passed": 256,
       "total": 256,
-      "average_power_w": 5.249406226263292e-06,
-      "energy_per_operation_j": 5.249406226263293e-14,
-      "worst_output_settling_s": 6.467827078661842e-10,
-      "mos_gate_area_um2": 3.448800000000002,
-      "mos_finger_count": 338.0,
-      "objective_ed2a": 7.573471446740049e-32,
+      "average_power_w": 5.50363364324902e-06,
+      "energy_per_operation_j": 5.503633643249021e-14,
+      "worst_output_settling_s": 5.783729729430645e-10,
+      "mos_gate_area_um2": 3.6864000000000026,
+      "mos_finger_count": 342.0,
+      "objective_ed2a": 6.786845379318567e-32,
       "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true,
-      "voltages": {
-        "1.2": {
-          "vdd": 1.2,
-          "passed": 256,
-          "total": 256,
-          "objective_valid": true,
-          "average_power_w": 5.249406226263292e-06,
-          "energy_per_operation_j": 5.249406226263293e-14,
-          "worst_output_settling_s": 6.467827078661842e-10,
-          "mos_gate_area_um2": 3.448800000000002,
-          "mos_finger_count": 338.0,
-          "objective_ed2a": 7.573471446740049e-32,
-          "dut_sha256": "9c431aa70ad32ebd3528c954470149ef1c2ebf5b26edc76768dae552319452ab",
-          "library": "checkpoint3Dadda",
-          "cell": "multiplier",
-          "submitted_at": "2026-12-01T19:06:10.760791+00:00"
-        },
-        "1.0": {
-          "vdd": 1.0,
-          "passed": 256,
-          "total": 256,
-          "objective_valid": true,
-          "average_power_w": 3.5663469993161444e-06,
-          "energy_per_operation_j": 3.566346999316145e-14,
-          "worst_output_settling_s": 9.542153453142582e-10,
-          "mos_gate_area_um2": 3.448800000000002,
-          "mos_finger_count": 338.0,
-          "objective_ed2a": 1.1199132932265822e-31,
-          "dut_sha256": "9c431aa70ad32ebd3528c954470149ef1c2ebf5b26edc76768dae552319452ab",
-          "library": "checkpoint3Dadda",
-          "cell": "multiplier",
-          "submitted_at": "2026-12-01T19:06:10.760791+00:00"
-        },
-        "0.8": {
-          "vdd": 0.8,
-          "passed": 256,
-          "total": 256,
-          "objective_valid": true,
-          "average_power_w": 2.2329363343966953e-06,
-          "energy_per_operation_j": 2.2329363343966956e-14,
-          "worst_output_settling_s": 2.035865925914286e-09,
-          "mos_gate_area_um2": 3.448800000000002,
-          "mos_finger_count": 338.0,
-          "objective_ed2a": 3.191851647888751e-31,
-          "dut_sha256": "9c431aa70ad32ebd3528c954470149ef1c2ebf5b26edc76768dae552319452ab",
-          "library": "checkpoint3Dadda",
-          "cell": "multiplier",
-          "submitted_at": "2026-12-01T19:06:10.760791+00:00"
-        }
-      }
+      "verified_by_ta": true
     },
     {
       "uniqname": "saulro",
