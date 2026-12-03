@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T05:29:47.260157+00:00",
+  "updated_at": "2026-12-03T06:10:37.189674+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -2499,6 +2499,23 @@
           "submitted_at": "2026-11-12T21:49:12.779279+00:00"
         }
       }
+    },
+    {
+      "uniqname": "mdharamj",
+      "submitted_at": "2026-12-03T06:07:24.049169+00:00",
+      "library": "Mdharamj_proj",
+      "cell": "Dadda",
+      "dut_sha256": "69e0386f714a8921a0d8db8e85c39dae3c1d7363e84a4c132c77bf6a805389e0",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 6.479840931663651e-06,
+      "energy_per_operation_j": 6.479840931663651e-14,
+      "worst_output_settling_s": 1.3540296512487983e-09,
+      "mos_gate_area_um2": 6.307200000000001,
+      "mos_finger_count": 438.0,
+      "objective_ed2a": 7.493026994217295e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
     },
     {
       "uniqname": "qiyuez",
