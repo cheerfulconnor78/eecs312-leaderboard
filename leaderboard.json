@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T06:10:37.189674+00:00",
+  "updated_at": "2026-12-03T06:20:21.411389+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -724,18 +724,18 @@
     },
     {
       "uniqname": "dgjak",
-      "submitted_at": "2026-12-03T00:14:00.127288+00:00",
-      "library": "MULT3",
+      "submitted_at": "2026-12-03T06:18:11.579117+00:00",
+      "library": "MULT3_opt",
       "cell": "MULT4x4",
-      "dut_sha256": "a9b48b24f014e9cebe424ada6d367a037e5013d67a9bbbc7ba9d51581704595e",
+      "dut_sha256": "69e07c32f900a40ab72f0fe286c157b760bda0f5f27f8bc5649b13cb38e4c23b",
       "passed": 256,
       "total": 256,
-      "average_power_w": 4.528098060714077e-06,
-      "energy_per_operation_j": 4.528098060714077e-14,
-      "worst_output_settling_s": 7.474836312113132e-10,
-      "mos_gate_area_um2": 2.404800000000001,
+      "average_power_w": 5.1421212093569325e-06,
+      "energy_per_operation_j": 5.1421212093569335e-14,
+      "worst_output_settling_s": 6.609057009898637e-10,
+      "mos_gate_area_um2": 2.6568000000000005,
       "mos_finger_count": 334.0,
-      "objective_ed2a": 6.084125446071142e-32,
+      "objective_ed2a": 5.967331551462226e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
