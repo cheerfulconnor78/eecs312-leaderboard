@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T06:37:44.629021+00:00",
+  "updated_at": "2026-12-03T07:09:22.716384+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -2097,6 +2097,23 @@
           "submitted_at": "2026-11-12T18:18:12.191241+00:00"
         }
       }
+    },
+    {
+      "uniqname": "ximingw",
+      "submitted_at": "2026-12-03T07:03:50.254939+00:00",
+      "library": "Project3_D2",
+      "cell": "multiplier44",
+      "dut_sha256": "59643e2096715c87ef4994bf15a1c1652296fd7d034bf97f66a5609cc0dc092f",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 8.860674942739068e-06,
+      "energy_per_operation_j": 8.860674942739068e-14,
+      "worst_output_settling_s": 9.3408347531996e-10,
+      "mos_gate_area_um2": 5.990399999999998,
+      "mos_finger_count": 696.0,
+      "objective_ed2a": 4.63120500148241e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
     },
     {
       "uniqname": "rainebuc",
