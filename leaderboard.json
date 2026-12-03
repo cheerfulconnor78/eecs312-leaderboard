@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:54:30.268804+00:00",
+  "updated_at": "2026-12-03T05:29:47.260157+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -908,6 +908,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "cotalbot",
+      "submitted_at": "2026-12-03T05:27:08.799245+00:00",
+      "library": "design2",
+      "cell": "mult4x4-opt2",
+      "dut_sha256": "0efb57dc586fd6e783dbbf8882798df217da65d5b9cbefe673613f67fbf00756",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.56511516459878e-06,
+      "energy_per_operation_j": 5.5651151645987804e-14,
+      "worst_output_settling_s": 6.182447311420559e-10,
+      "mos_gate_area_um2": 3.4848000000000012,
+      "mos_finger_count": 376.0,
+      "objective_ed2a": 7.412639198674219e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "saulro",
       "submitted_at": "2026-12-01T03:43:02.722000+00:00",
       "library": "finalProject",
@@ -1174,23 +1191,6 @@
           "submitted_at": "2026-11-23T20:59:43.964662+00:00"
         }
       }
-    },
-    {
-      "uniqname": "cotalbot",
-      "submitted_at": "2026-12-03T04:28:53.487223+00:00",
-      "library": "design2",
-      "cell": "mult4x4-opt2",
-      "dut_sha256": "1f02b01c203dc60d715faf64a2b2baaff33ee4b6550ed3e95f5af9bc3ea22d5c",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 4.760866183306971e-06,
-      "energy_per_operation_j": 4.760866183306971e-14,
-      "worst_output_settling_s": 8.862922083691514e-10,
-      "mos_gate_area_um2": 2.7072000000000016,
-      "mos_finger_count": 376.0,
-      "objective_ed2a": 1.0124187475816357e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
     },
     {
       "uniqname": "yudana",
