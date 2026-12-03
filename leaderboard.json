@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:38:28.724386+00:00",
+  "updated_at": "2026-12-03T19:01:38.453000+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -1326,6 +1326,23 @@
           "submitted_at": "2026-12-01T02:26:10.352009+00:00"
         }
       }
+    },
+    {
+      "uniqname": "jacklucx",
+      "submitted_at": "2026-12-03T18:59:02.698454+00:00",
+      "library": "project_design_3",
+      "cell": "Multiplier_ripple_carry",
+      "dut_sha256": "64c8eb0c4325e32724ce3c5039e089a83cc7bdf0cc43876f8382afdad62faa30",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 7.1016924077568724e-06,
+      "energy_per_operation_j": 7.101692407756873e-14,
+      "worst_output_settling_s": 7.703161718966093e-10,
+      "mos_gate_area_um2": 3.7151999999999994,
+      "mos_finger_count": 344.0,
+      "objective_ed2a": 1.565604593852179e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
     },
     {
       "uniqname": "adejman",
