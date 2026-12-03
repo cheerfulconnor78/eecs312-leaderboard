@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:00:47.915712+00:00",
+  "updated_at": "2026-12-03T18:32:37.990690+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -1412,6 +1412,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "mdharamj",
+      "submitted_at": "2026-12-03T18:29:34.190597+00:00",
+      "library": "Mdharamj_proj",
+      "cell": "Dadda",
+      "dut_sha256": "00f7c5221ed79db38e617708560e0b7b0b8abeaf35a4cff76b35c68d222402e7",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 7.585993608553264e-06,
+      "energy_per_operation_j": 7.585993608553264e-14,
+      "worst_output_settling_s": 5.969120788848802e-10,
+      "mos_gate_area_um2": 6.7104000000000035,
+      "mos_finger_count": 412.0,
+      "objective_ed2a": 1.8137674996528268e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "angmale",
       "submitted_at": "2026-12-02T02:45:46.972689+00:00",
       "library": "project",
@@ -1645,23 +1662,6 @@
           "submitted_at": "2026-12-02T02:35:13.550800+00:00"
         }
       }
-    },
-    {
-      "uniqname": "mdharamj",
-      "submitted_at": "2026-12-03T17:40:55.336237+00:00",
-      "library": "Mdharamj_proj",
-      "cell": "Dadda",
-      "dut_sha256": "897a366c8de0f3fd3b054399ba02e5a1f43858b7ebf07a04add0ec86a3b13999",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 8.067911012916264e-06,
-      "energy_per_operation_j": 8.067911012916264e-14,
-      "worst_output_settling_s": 6.215093175385001e-10,
-      "mos_gate_area_um2": 7.689600000000003,
-      "mos_finger_count": 470.0,
-      "objective_ed2a": 2.396404554319824e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
     },
     {
       "uniqname": "liqianli",
