@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:26:32.621665+00:00",
+  "updated_at": "2026-12-04T22:29:38.601303+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -1736,18 +1736,18 @@
     },
     {
       "uniqname": "nklug",
-      "submitted_at": "2026-12-04T19:58:40.339237+00:00",
+      "submitted_at": "2026-12-04T22:26:01.146679+00:00",
       "library": "Checkpoint2",
       "cell": "Design3",
-      "dut_sha256": "4dfefd0033679c317ec0668781d667f82d34983a4b5a3605f36447de249516ef",
+      "dut_sha256": "36591002943f7f76d6e2854cebcbc0192b76bebb0d89517b2406f1a09d06f698",
       "passed": 256,
       "total": 256,
-      "average_power_w": 9.51341445680141e-06,
-      "energy_per_operation_j": 9.51341445680141e-14,
-      "worst_output_settling_s": 7.229631598849042e-10,
-      "mos_gate_area_um2": 9.316800000000002,
+      "average_power_w": 9.186159558137298e-06,
+      "energy_per_operation_j": 9.186159558137299e-14,
+      "worst_output_settling_s": 7.415083487819722e-10,
+      "mos_gate_area_um2": 8.539200000000006,
       "mos_finger_count": 448.0,
-      "objective_ed2a": 4.632714375484114e-31,
+      "objective_ed2a": 4.313037760882089e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
