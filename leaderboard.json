@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:26:11.872110+00:00",
+  "updated_at": "2026-12-04T16:41:03.612614+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -759,6 +759,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "ethancon",
+      "submitted_at": "2026-12-04T16:38:36.593340+00:00",
+      "library": "checkpoint3Dadda",
+      "cell": "multiplier",
+      "dut_sha256": "6267b049716b17bb7ad588ddac1cbb9a9e2ce20be5e122146e4780ad6c9f0317",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.309906899567387e-06,
+      "energy_per_operation_j": 5.3099068995673874e-14,
+      "worst_output_settling_s": 5.785707345029493e-10,
+      "mos_gate_area_um2": 3.4344000000000023,
+      "mos_finger_count": 342.0,
+      "objective_ed2a": 6.104508550818388e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "kaberia",
       "submitted_at": "2026-12-02T03:19:26.809890+00:00",
       "library": "project",
@@ -839,23 +856,6 @@
       "mos_gate_area_um2": 3.052800000000002,
       "mos_finger_count": 376.0,
       "objective_ed2a": 6.570287270200296e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "ethancon",
-      "submitted_at": "2026-12-02T21:58:03.252142+00:00",
-      "library": "checkpoint3Dadda",
-      "cell": "multiplier_TB",
-      "dut_sha256": "e4fa6d29d779cc3de81c7829497cf5df3c7ec7310dee2b7ccc5d611dbe98bab4",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 5.50363364324902e-06,
-      "energy_per_operation_j": 5.503633643249021e-14,
-      "worst_output_settling_s": 5.783729729430645e-10,
-      "mos_gate_area_um2": 3.6864000000000026,
-      "mos_finger_count": 342.0,
-      "objective_ed2a": 6.786845379318567e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
