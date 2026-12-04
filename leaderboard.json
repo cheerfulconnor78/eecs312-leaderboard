@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:54:40.677960+00:00",
+  "updated_at": "2026-12-04T18:31:37.367554+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -996,18 +996,18 @@
     },
     {
       "uniqname": "danlwill",
-      "submitted_at": "2026-12-04T17:51:49.368903+00:00",
+      "submitted_at": "2026-12-04T18:28:49.340729+00:00",
       "library": "project_lib_design3",
       "cell": "multiplier_2",
-      "dut_sha256": "5cfbc5c5089c21aaf8e498c9478941e9c37ca67e017e93566bd2a574cfc0afa5",
+      "dut_sha256": "1089cb343255d3d400254e918c60d6b1e9a1e76b03e19bf505716c630a30696f",
       "passed": 256,
       "total": 256,
-      "average_power_w": 5.359467362601569e-06,
-      "energy_per_operation_j": 5.35946736260157e-14,
-      "worst_output_settling_s": 7.022498322622331e-10,
-      "mos_gate_area_um2": 3.782400000000003,
+      "average_power_w": 5.193699545739923e-06,
+      "energy_per_operation_j": 5.193699545739924e-14,
+      "worst_output_settling_s": 7.362594345634515e-10,
+      "mos_gate_area_um2": 3.528000000000001,
       "mos_finger_count": 392.0,
-      "objective_ed2a": 9.997061727563112e-32,
+      "objective_ed2a": 9.932696020740048e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
