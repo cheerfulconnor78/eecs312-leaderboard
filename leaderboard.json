@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:51:06.910273+00:00",
+  "updated_at": "2026-12-04T17:05:58.972094+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -288,18 +288,18 @@
     },
     {
       "uniqname": "ncmelp",
-      "submitted_at": "2026-12-03T06:35:48.378891+00:00",
+      "submitted_at": "2026-12-04T17:03:57.503057+00:00",
       "library": "design_one",
       "cell": "DaddaMult_BASIC_TG_OPT_121_inv",
-      "dut_sha256": "1896e32fe91c59703c3d366aabfd2fdfcc093683f84bacae8700efaa26962a8d",
+      "dut_sha256": "0597fc34693a1937fa7fd0a7b09f6cd0b2e01a41bbac8e57015350bd7bf72893",
       "passed": 256,
       "total": 256,
-      "average_power_w": 4.8531153694491675e-06,
-      "energy_per_operation_j": 4.853115369449168e-14,
-      "worst_output_settling_s": 5.659264747762634e-10,
+      "average_power_w": 4.820745173069633e-06,
+      "energy_per_operation_j": 4.8207451730696324e-14,
+      "worst_output_settling_s": 5.659263252819362e-10,
       "mos_gate_area_um2": 2.404800000000002,
       "mos_finger_count": 302.0,
-      "objective_ed2a": 3.737830482013981e-32,
+      "objective_ed2a": 3.712897255140597e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
