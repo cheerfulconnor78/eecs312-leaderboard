@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:41:53.830203+00:00",
+  "updated_at": "2026-12-04T06:56:06.436153+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -927,6 +927,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "mdharamj",
+      "submitted_at": "2026-12-04T06:53:19.032202+00:00",
+      "library": "Mdharamj_proj",
+      "cell": "Dadda",
+      "dut_sha256": "4d4d11517c658ddc4c964f2de12b892538e87ee57baec8e3aebc7ea2995a0330",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.2673527419411495e-06,
+      "energy_per_operation_j": 5.2673527419411494e-14,
+      "worst_output_settling_s": 7.34288084066456e-10,
+      "mos_gate_area_um2": 2.937600000000001,
+      "mos_finger_count": 382.0,
+      "objective_ed2a": 8.342918934223063e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "saiyar",
       "submitted_at": "2026-12-02T04:22:16.993333+00:00",
       "library": "MULT4X4_D3_EVENBETTER",
@@ -1007,23 +1024,6 @@
       "mos_gate_area_um2": 4.464,
       "mos_finger_count": 356.0,
       "objective_ed2a": 9.029819633654827e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "mdharamj",
-      "submitted_at": "2026-12-04T06:20:13.395152+00:00",
-      "library": "Mdharamj_proj",
-      "cell": "Dadda",
-      "dut_sha256": "db6fd7960655c48a74c4c6ca00eedd86aeb4be9edc6548117c6a5bd3112020f9",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 5.1021288407869676e-06,
-      "energy_per_operation_j": 5.102128840786968e-14,
-      "worst_output_settling_s": 8.078279218756907e-10,
-      "mos_gate_area_um2": 2.721600000000001,
-      "mos_finger_count": 362.0,
-      "objective_ed2a": 9.061778405784796e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
