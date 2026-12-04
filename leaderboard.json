@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:01:08.451167+00:00",
+  "updated_at": "2026-12-04T19:15:00.607146+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -810,6 +810,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "liqianli",
+      "submitted_at": "2026-12-04T19:12:30.523831+00:00",
+      "library": "final_project",
+      "cell": "Design3",
+      "dut_sha256": "2deb73869a8220e69fed108c56f471af135734b342cd7ddd6803e7d98af874de",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.654681130877368e-06,
+      "energy_per_operation_j": 5.654681130877368e-14,
+      "worst_output_settling_s": 6.83832931959919e-10,
+      "mos_gate_area_um2": 2.692800000000002,
+      "mos_finger_count": 338.0,
+      "objective_ed2a": 7.120528711435591e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "saiyar",
       "submitted_at": "2026-12-02T04:22:16.993333+00:00",
       "library": "MULT4X4_D3_EVENBETTER",
@@ -1428,23 +1445,6 @@
       "mos_gate_area_um2": 7.387200000000009,
       "mos_finger_count": 384.0,
       "objective_ed2a": 1.9492365743417316e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "liqianli",
-      "submitted_at": "2026-12-04T04:11:50.434276+00:00",
-      "library": "final_project",
-      "cell": "Design2",
-      "dut_sha256": "f7dbf0b2d6549a7773f9ad2f264d92cc712e71bc6ddce1107e6294561fa22988",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 6.510037084773875e-06,
-      "energy_per_operation_j": 6.510037084773876e-14,
-      "worst_output_settling_s": 9.847896455482216e-10,
-      "mos_gate_area_um2": 3.5136000000000016,
-      "mos_finger_count": 384.0,
-      "objective_ed2a": 2.2183125091340354e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
