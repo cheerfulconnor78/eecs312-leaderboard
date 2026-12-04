@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T23:59:18.216670+00:00",
+  "updated_at": "2026-12-04T01:26:38.699584+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -1094,6 +1094,23 @@
       }
     },
     {
+      "uniqname": "ajahr",
+      "submitted_at": "2026-12-04T01:23:54.869747+00:00",
+      "library": "Project",
+      "cell": "Mirror_multiplier",
+      "dut_sha256": "1839f08f56cde3fb93975e678dad25e9ba23bb831af5e7e30ccd85707962cbc5",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.138922744913311e-06,
+      "energy_per_operation_j": 5.138922744913312e-14,
+      "worst_output_settling_s": 8.812002516872151e-10,
+      "mos_gate_area_um2": 2.649600000000002,
+      "mos_finger_count": 368.0,
+      "objective_ed2a": 1.0573082695855898e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "yudana",
       "submitted_at": "2026-12-01T01:00:20.089804+00:00",
       "library": "project",
@@ -1594,23 +1611,6 @@
       "mos_gate_area_um2": 6.436800000000003,
       "mos_finger_count": 452.0,
       "objective_ed2a": 1.8785987150571606e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "ajahr",
-      "submitted_at": "2026-12-03T06:31:33.381938+00:00",
-      "library": "Project",
-      "cell": "Dadda",
-      "dut_sha256": "a540d41f5ce141935d22d77c0e7bb95e273d4e7b4e5bfcf0afa7c4008f7db357",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 6.2972235881169745e-06,
-      "energy_per_operation_j": 6.297223588116975e-14,
-      "worst_output_settling_s": 7.48327529247278e-10,
-      "mos_gate_area_um2": 5.472000000000002,
-      "mos_finger_count": 400.0,
-      "objective_ed2a": 1.9296504571819717e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
