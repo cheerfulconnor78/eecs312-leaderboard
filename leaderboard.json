@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:20:18.819362+00:00",
+  "updated_at": "2026-12-04T02:28:55.714422+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -2438,8 +2438,8 @@
     },
     {
       "uniqname": "sejoonp",
-      "submitted_at": "2026-11-14T04:16:08.818431+00:00",
-      "library": "FinalProj",
+      "submitted_at": "2026-12-04T02:25:24.079529+00:00",
+      "library": "Design2",
       "cell": "Multiplier",
       "dut_sha256": "c1ce68ee3579a28c584752ca1dc362a710b5326ae230e7c09e30b9bcc14c8c13",
       "passed": 256,
@@ -2451,57 +2451,7 @@
       "mos_finger_count": 456.0,
       "objective_ed2a": 1.1078629794001807e-30,
       "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true,
-      "voltages": {
-        "1.2": {
-          "vdd": 1.2,
-          "passed": 256,
-          "total": 256,
-          "objective_valid": true,
-          "average_power_w": 5.312480944730473e-06,
-          "energy_per_operation_j": 5.312480944730473e-14,
-          "worst_output_settling_s": 2.5202618351682317e-09,
-          "mos_gate_area_um2": 3.2832,
-          "mos_finger_count": 456.0,
-          "objective_ed2a": 1.1078629794001807e-30,
-          "dut_sha256": "c1ce68ee3579a28c584752ca1dc362a710b5326ae230e7c09e30b9bcc14c8c13",
-          "library": "FinalProj",
-          "cell": "Multiplier",
-          "submitted_at": "2026-11-14T04:16:08.818431+00:00"
-        },
-        "1.0": {
-          "vdd": 1.0,
-          "passed": 256,
-          "total": 256,
-          "objective_valid": true,
-          "average_power_w": 3.630923725635043e-06,
-          "energy_per_operation_j": 3.630923725635043e-14,
-          "worst_output_settling_s": 4.004486560953343e-09,
-          "mos_gate_area_um2": 3.2832,
-          "mos_finger_count": 456.0,
-          "objective_ed2a": 1.911648964732931e-30,
-          "dut_sha256": "c1ce68ee3579a28c584752ca1dc362a710b5326ae230e7c09e30b9bcc14c8c13",
-          "library": "FinalProj",
-          "cell": "Multiplier",
-          "submitted_at": "2026-11-14T04:16:08.818431+00:00"
-        },
-        "0.8": {
-          "vdd": 0.8,
-          "passed": 218,
-          "total": 256,
-          "objective_valid": false,
-          "average_power_w": 2.2848351282622783e-06,
-          "energy_per_operation_j": 2.2848351282622785e-14,
-          "worst_output_settling_s": 9.32155263700075e-09,
-          "mos_gate_area_um2": 3.2832,
-          "mos_finger_count": 456.0,
-          "objective_ed2a": null,
-          "dut_sha256": "c1ce68ee3579a28c584752ca1dc362a710b5326ae230e7c09e30b9bcc14c8c13",
-          "library": "FinalProj",
-          "cell": "Multiplier",
-          "submitted_at": "2026-11-14T04:16:08.818431+00:00"
-        }
-      }
+      "verified_by_ta": true
     },
     {
       "uniqname": "akandhai",
