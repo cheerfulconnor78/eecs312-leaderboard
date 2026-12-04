@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T18:31:37.367554+00:00",
+  "updated_at": "2026-12-04T18:39:23.390428+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -622,23 +622,6 @@
           "submitted_at": "2026-12-01T23:17:49.496077+00:00"
         }
       }
-    },
-    {
-      "uniqname": "nathanyw",
-      "submitted_at": "2026-12-04T04:29:43.871677+00:00",
-      "library": "FinalProject",
-      "cell": "DaddaTreeMultiplier_v4",
-      "dut_sha256": "8401229358bee708f752ce19354a465d32e4e5cd8734ae565028dcd896e7397d",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 4.716556986365234e-06,
-      "energy_per_operation_j": 4.7165569863652346e-14,
-      "worst_output_settling_s": 7.390712257364083e-10,
-      "mos_gate_area_um2": 2.1168000000000005,
-      "mos_finger_count": 294.0,
-      "objective_ed2a": 5.453527422950157e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
     },
     {
       "uniqname": "ximingw",
@@ -1479,6 +1462,23 @@
       "mos_gate_area_um2": 5.529600000000007,
       "mos_finger_count": 392.0,
       "objective_ed2a": 2.5311120380074703e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
+      "uniqname": "nathanyw",
+      "submitted_at": "2026-12-04T18:31:43.607577+00:00",
+      "library": "FinalProject",
+      "cell": "WallaceTreeMultiplierNew",
+      "dut_sha256": "ca5aaac38905e160938a15bdd2583162ebdcf0531e030d0745b5280d2fa21589",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 8.187552133203481e-06,
+      "energy_per_operation_j": 8.187552133203483e-14,
+      "worst_output_settling_s": 8.530547641147729e-10,
+      "mos_gate_area_um2": 5.068800000000002,
+      "mos_finger_count": 704.0,
+      "objective_ed2a": 3.020042532836089e-31,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
