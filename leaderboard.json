@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:07:01.539517+00:00",
+  "updated_at": "2026-12-04T16:26:11.872110+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -574,18 +574,18 @@
     },
     {
       "uniqname": "saulro",
-      "submitted_at": "2026-12-04T06:39:37.039652+00:00",
+      "submitted_at": "2026-12-04T16:23:59.405542+00:00",
       "library": "finalProject",
-      "cell": "WallaceTree_3",
-      "dut_sha256": "84d0c315888e482718e0c7172bc4b94a2669bc61eaad5a5fec58a0687cf2491b",
+      "cell": "WallaceTree_Stage2",
+      "dut_sha256": "189307811d913fea0c2ba68cda3606b172726f35ed04c46f57fa1b9622be6ff4",
       "passed": 256,
       "total": 256,
-      "average_power_w": 4.749265913906084e-06,
-      "energy_per_operation_j": 4.749265913906084e-14,
-      "worst_output_settling_s": 6.43882150111587e-10,
-      "mos_gate_area_um2": 2.656800000000001,
-      "mos_finger_count": 362.0,
-      "objective_ed2a": 5.231161408472214e-32,
+      "average_power_w": 4.734711756139579e-06,
+      "energy_per_operation_j": 4.7347117561395794e-14,
+      "worst_output_settling_s": 6.717522572973168e-10,
+      "mos_gate_area_um2": 2.476800000000001,
+      "mos_finger_count": 336.0,
+      "objective_ed2a": 5.291791845670985e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
