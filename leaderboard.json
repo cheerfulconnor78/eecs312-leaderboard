@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:23:09.625194+00:00",
+  "updated_at": "2026-12-04T03:25:38.588357+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -894,18 +894,18 @@
     },
     {
       "uniqname": "cotalbot",
-      "submitted_at": "2026-12-03T05:27:08.799245+00:00",
+      "submitted_at": "2026-12-04T03:20:51.557203+00:00",
       "library": "design2",
-      "cell": "mult4x4-opt2",
-      "dut_sha256": "0efb57dc586fd6e783dbbf8882798df217da65d5b9cbefe673613f67fbf00756",
+      "cell": "mult4x4-opt3",
+      "dut_sha256": "254cc051610efb8afcf45b6b2fefaf1fd50ae79f03f4732b59651375c7fc259b",
       "passed": 256,
       "total": 256,
-      "average_power_w": 5.56511516459878e-06,
-      "energy_per_operation_j": 5.5651151645987804e-14,
-      "worst_output_settling_s": 6.182447311420559e-10,
-      "mos_gate_area_um2": 3.4848000000000012,
+      "average_power_w": 5.507904085018541e-06,
+      "energy_per_operation_j": 5.507904085018542e-14,
+      "worst_output_settling_s": 6.383877169427252e-10,
+      "mos_gate_area_um2": 3.1032000000000033,
       "mos_finger_count": 376.0,
-      "objective_ed2a": 7.412639198674219e-32,
+      "objective_ed2a": 6.965706635435187e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
