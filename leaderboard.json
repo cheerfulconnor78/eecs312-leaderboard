@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:41:03.612614+00:00",
+  "updated_at": "2026-12-04T16:47:15.927728+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -860,6 +860,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "vaibh",
+      "submitted_at": "2026-12-04T16:44:46.193087+00:00",
+      "library": "checkpoint_1",
+      "cell": "wallace",
+      "dut_sha256": "10173b29656d133aba3fb5d7280b7c8bf06072989c3977edcb2fdef063b0408a",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 4.528042099105834e-06,
+      "energy_per_operation_j": 4.528042099105835e-14,
+      "worst_output_settling_s": 6.153343180394608e-10,
+      "mos_gate_area_um2": 3.8447999999999998,
+      "mos_finger_count": 356.0,
+      "objective_ed2a": 6.591837358516143e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "cotalbot",
       "submitted_at": "2026-12-04T03:20:51.557203+00:00",
       "library": "design2",
@@ -1648,23 +1665,6 @@
           "submitted_at": "2026-11-26T03:03:49.761493+00:00"
         }
       }
-    },
-    {
-      "uniqname": "vaibh",
-      "submitted_at": "2026-12-04T16:03:04.486763+00:00",
-      "library": "checkpoint_1",
-      "cell": "carry_save",
-      "dut_sha256": "681f8b28fb25fc014663102ec2ffce53d77769cc1a94fa51aa9fc399974f56de",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 6.852164601910939e-06,
-      "energy_per_operation_j": 6.852164601910939e-14,
-      "worst_output_settling_s": 9.419867421473041e-10,
-      "mos_gate_area_um2": 5.184,
-      "mos_finger_count": 472.0,
-      "objective_ed2a": 3.151972071446291e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
     },
     {
       "uniqname": "venkiyer",
