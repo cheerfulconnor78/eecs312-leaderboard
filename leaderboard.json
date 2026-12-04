@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:10:39.863718+00:00",
+  "updated_at": "2026-12-04T20:31:45.238952+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -1346,6 +1346,23 @@
           "submitted_at": "2026-11-18T17:20:52.258723+00:00"
         }
       }
+    },
+    {
+      "uniqname": "kbulusu",
+      "submitted_at": "2026-12-04T20:28:47.740353+00:00",
+      "library": "Design2",
+      "cell": "d2_MULT",
+      "dut_sha256": "1c50c15946252d28b71a96c86734a22bd095509d88ea54bbb2b0912fed712ec7",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.489452602141185e-06,
+      "energy_per_operation_j": 5.489452602141185e-14,
+      "worst_output_settling_s": 8.907631358656912e-10,
+      "mos_gate_area_um2": 3.8375999999999975,
+      "mos_finger_count": 385.0,
+      "objective_ed2a": 1.671526307022685e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
     },
     {
       "uniqname": "lmalmros",
