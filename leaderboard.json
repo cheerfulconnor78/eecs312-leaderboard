@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:46:38.969571+00:00",
+  "updated_at": "2026-12-04T09:22:37.978933+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -725,6 +725,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "lmalmros",
+      "submitted_at": "2026-12-04T09:19:30.753271+00:00",
+      "library": "checkpoint3Dadda",
+      "cell": "multiplier",
+      "dut_sha256": "6267b049716b17bb7ad588ddac1cbb9a9e2ce20be5e122146e4780ad6c9f0317",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.309906899567387e-06,
+      "energy_per_operation_j": 5.3099068995673874e-14,
+      "worst_output_settling_s": 5.785707345029493e-10,
+      "mos_gate_area_um2": 3.4344000000000023,
+      "mos_finger_count": 342.0,
+      "objective_ed2a": 6.104508550818388e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "kaberia",
       "submitted_at": "2026-12-02T03:19:26.809890+00:00",
       "library": "project",
@@ -1395,23 +1412,6 @@
           "submitted_at": "2026-11-18T17:20:52.258723+00:00"
         }
       }
-    },
-    {
-      "uniqname": "lmalmros",
-      "submitted_at": "2026-12-02T22:44:45.804518+00:00",
-      "library": "checkpoint3RippleMirror",
-      "cell": "mulitplier",
-      "dut_sha256": "287b3c593388d16d4528f57e54f58a5b811a37371737bf8365f04b382d0af0a6",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 5.728344022089538e-06,
-      "energy_per_operation_j": 5.728344022089538e-14,
-      "worst_output_settling_s": 9.303506862515303e-10,
-      "mos_gate_area_um2": 3.6,
-      "mos_finger_count": 392.0,
-      "objective_ed2a": 1.7849454886648959e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
     },
     {
       "uniqname": "angmale",
