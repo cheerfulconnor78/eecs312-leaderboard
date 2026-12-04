@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:43:31.102982+00:00",
+  "updated_at": "2026-12-04T20:06:02.271038+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -654,23 +654,6 @@
       "mos_gate_area_um2": 2.419200000000001,
       "mos_finger_count": 336.0,
       "objective_ed2a": 6.033366413025196e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "yoonseok",
-      "submitted_at": "2026-12-04T04:17:48.099319+00:00",
-      "library": "FinalProject",
-      "cell": "DaddaTreeMultiplier_v3",
-      "dut_sha256": "984b829afa2440087c68b5b0b8fa46f782ce49bee32556cb2847f59aae8af108",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 5.365786946168672e-06,
-      "energy_per_operation_j": 5.365786946168672e-14,
-      "worst_output_settling_s": 6.440550470169758e-10,
-      "mos_gate_area_um2": 2.736000000000002,
-      "mos_finger_count": 356.0,
-      "objective_ed2a": 6.089694321688359e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
@@ -2085,6 +2068,23 @@
           "submitted_at": "2026-11-24T23:51:30.005137+00:00"
         }
       }
+    },
+    {
+      "uniqname": "yoonseok",
+      "submitted_at": "2026-12-04T19:57:38.080441+00:00",
+      "library": "FinalProject",
+      "cell": "RippleCarryArrayMultiplier240",
+      "dut_sha256": "0f33e8bd3f94518a8d8a949e7f9f95a1ff775b4566f308bdd0b809c1e0131224",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 1.189765819489163e-05,
+      "energy_per_operation_j": 1.189765819489163e-13,
+      "worst_output_settling_s": 9.176386071753378e-10,
+      "mos_gate_area_um2": 7.603200000000002,
+      "mos_finger_count": 704.0,
+      "objective_ed2a": 7.6173034473883305e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
     },
     {
       "uniqname": "danqihu",
