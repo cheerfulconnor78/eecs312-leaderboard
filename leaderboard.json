@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:17:01.732388+00:00",
+  "updated_at": "2026-12-04T02:20:18.819362+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -1092,6 +1092,23 @@
           "submitted_at": "2026-11-23T20:59:43.964662+00:00"
         }
       }
+    },
+    {
+      "uniqname": "solaris",
+      "submitted_at": "2026-12-04T02:17:56.677402+00:00",
+      "library": "design2",
+      "cell": "multiplier_2",
+      "dut_sha256": "4778dd0c065ba016e7bb63013dc02d125e77a85e039b3899d86f9f4fe4d6736b",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.438383672164429e-06,
+      "energy_per_operation_j": 5.4383836721644297e-14,
+      "worst_output_settling_s": 8.688077463686872e-10,
+      "mos_gate_area_um2": 2.419200000000002,
+      "mos_finger_count": 336.0,
+      "objective_ed2a": 9.930908628960583e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
     },
     {
       "uniqname": "ajahr",
