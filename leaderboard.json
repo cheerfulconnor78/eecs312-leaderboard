@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:29:38.601303+00:00",
+  "updated_at": "2026-12-04T22:41:01.971831+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -422,6 +422,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "ximingw",
+      "submitted_at": "2026-12-04T22:38:28.482563+00:00",
+      "library": "Project3_D4",
+      "cell": "multiplier44",
+      "dut_sha256": "1cfd536c7ef2d6d49415afd9f2644ae00067b056447efec74bd25055f5049623",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 4.89394041299597e-06,
+      "energy_per_operation_j": 4.89394041299597e-14,
+      "worst_output_settling_s": 5.706030111510049e-10,
+      "mos_gate_area_um2": 2.887200000000002,
+      "mos_finger_count": 364.0,
+      "objective_ed2a": 4.600485482821406e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "yaghofgm",
       "submitted_at": "2026-11-24T04:42:36.927094+00:00",
       "library": "MULT4X4_D2final_1",
@@ -639,23 +656,6 @@
           "submitted_at": "2026-12-01T23:17:49.496077+00:00"
         }
       }
-    },
-    {
-      "uniqname": "ximingw",
-      "submitted_at": "2026-12-04T03:20:37.855164+00:00",
-      "library": "Project3_D4",
-      "cell": "multiplier44",
-      "dut_sha256": "33ae8f3810ac21243241c3c9a00ce44c6b17c5dcedae492882c229f703733cf3",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 5.044132331299693e-06,
-      "energy_per_operation_j": 5.0441323312996934e-14,
-      "worst_output_settling_s": 6.231826932321624e-10,
-      "mos_gate_area_um2": 3.0240000000000022,
-      "mos_finger_count": 364.0,
-      "objective_ed2a": 5.923781431058447e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
     },
     {
       "uniqname": "hfghias",
