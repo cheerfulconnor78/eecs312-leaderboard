@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:21:21.485968+00:00",
+  "updated_at": "2026-12-04T16:07:01.539517+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -826,73 +826,6 @@
       }
     },
     {
-      "uniqname": "vaibh",
-      "submitted_at": "2026-11-30T04:04:12.476563+00:00",
-      "library": "checkpoint_1",
-      "cell": "wallace",
-      "dut_sha256": "320b54409b47e8efc6593323145a53a15f518b045a404669b949a8e5d289893d",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 4.239892676139194e-06,
-      "energy_per_operation_j": 4.239892676139194e-14,
-      "worst_output_settling_s": 6.186731772595564e-10,
-      "mos_gate_area_um2": 3.9744000000000006,
-      "mos_finger_count": 368.0,
-      "objective_ed2a": 6.449841058851253e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true,
-      "voltages": {
-        "1.2": {
-          "vdd": 1.2,
-          "passed": 256,
-          "total": 256,
-          "objective_valid": true,
-          "average_power_w": 4.239892676139194e-06,
-          "energy_per_operation_j": 4.239892676139194e-14,
-          "worst_output_settling_s": 6.186731772595564e-10,
-          "mos_gate_area_um2": 3.9744000000000006,
-          "mos_finger_count": 368.0,
-          "objective_ed2a": 6.449841058851253e-32,
-          "dut_sha256": "320b54409b47e8efc6593323145a53a15f518b045a404669b949a8e5d289893d",
-          "library": "checkpoint_1",
-          "cell": "wallace",
-          "submitted_at": "2026-11-30T04:04:12.476563+00:00"
-        },
-        "1.0": {
-          "vdd": 1.0,
-          "passed": 256,
-          "total": 256,
-          "objective_valid": true,
-          "average_power_w": 2.9147598759677282e-06,
-          "energy_per_operation_j": 2.9147598759677284e-14,
-          "worst_output_settling_s": 9.427818318515065e-10,
-          "mos_gate_area_um2": 3.9744000000000006,
-          "mos_finger_count": 368.0,
-          "objective_ed2a": 1.0296669334620663e-31,
-          "dut_sha256": "320b54409b47e8efc6593323145a53a15f518b045a404669b949a8e5d289893d",
-          "library": "checkpoint_1",
-          "cell": "wallace",
-          "submitted_at": "2026-11-30T04:04:12.476563+00:00"
-        },
-        "0.8": {
-          "vdd": 0.8,
-          "passed": 256,
-          "total": 256,
-          "objective_valid": true,
-          "average_power_w": 1.8523333678021405e-06,
-          "energy_per_operation_j": 1.8523333678021406e-14,
-          "worst_output_settling_s": 2.0508224554238466e-09,
-          "mos_gate_area_um2": 3.9744000000000006,
-          "mos_finger_count": 368.0,
-          "objective_ed2a": 3.096327232767301e-31,
-          "dut_sha256": "320b54409b47e8efc6593323145a53a15f518b045a404669b949a8e5d289893d",
-          "library": "checkpoint_1",
-          "cell": "wallace",
-          "submitted_at": "2026-11-30T04:04:12.476563+00:00"
-        }
-      }
-    },
-    {
       "uniqname": "dwatkit",
       "submitted_at": "2026-12-03T04:45:17.865473+00:00",
       "library": "design2",
@@ -1715,6 +1648,23 @@
           "submitted_at": "2026-11-26T03:03:49.761493+00:00"
         }
       }
+    },
+    {
+      "uniqname": "vaibh",
+      "submitted_at": "2026-12-04T16:03:04.486763+00:00",
+      "library": "checkpoint_1",
+      "cell": "carry_save",
+      "dut_sha256": "681f8b28fb25fc014663102ec2ffce53d77769cc1a94fa51aa9fc399974f56de",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 6.852164601910939e-06,
+      "energy_per_operation_j": 6.852164601910939e-14,
+      "worst_output_settling_s": 9.419867421473041e-10,
+      "mos_gate_area_um2": 5.184,
+      "mos_finger_count": 472.0,
+      "objective_ed2a": 3.151972071446291e-31,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
     },
     {
       "uniqname": "venkiyer",
