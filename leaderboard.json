@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:49:57.738942+00:00",
+  "updated_at": "2026-12-05T03:56:58.642759+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -287,8 +287,8 @@
       }
     },
     {
-      "uniqname": "ncmelp",
-      "submitted_at": "2026-12-04T17:36:09.643996+00:00",
+      "uniqname": "menonsid",
+      "submitted_at": "2026-12-04T17:46:14.037371+00:00",
       "library": "design_one",
       "cell": "DaddaMult_BASIC_TG_OPT_121_inv",
       "dut_sha256": "bb9bc507d91387b12b394aee90917da36483136b7b54bee8d9e9e7e922d9ee77",
@@ -304,19 +304,19 @@
       "verified_by_ta": true
     },
     {
-      "uniqname": "menonsid",
-      "submitted_at": "2026-12-04T17:46:14.037371+00:00",
+      "uniqname": "ncmelp",
+      "submitted_at": "2026-12-05T03:54:54.751414+00:00",
       "library": "design_one",
       "cell": "DaddaMult_BASIC_TG_OPT_121_inv",
-      "dut_sha256": "bb9bc507d91387b12b394aee90917da36483136b7b54bee8d9e9e7e922d9ee77",
+      "dut_sha256": "7c34c030524636a563aa5d5014ee76921fbe441cb53f487d1993a7190fc758e5",
       "passed": 256,
       "total": 256,
-      "average_power_w": 4.763314069672147e-06,
-      "energy_per_operation_j": 4.763314069672147e-14,
-      "worst_output_settling_s": 5.669532526840325e-10,
+      "average_power_w": 4.777749148984985e-06,
+      "energy_per_operation_j": 4.777749148984985e-14,
+      "worst_output_settling_s": 5.667141240426837e-10,
       "mos_gate_area_um2": 2.361600000000002,
       "mos_finger_count": 302.0,
-      "objective_ed2a": 3.61584712297022e-32,
+      "objective_ed2a": 3.623746067627273e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
