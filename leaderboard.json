@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:02:24.428463+00:00",
+  "updated_at": "2026-12-05T01:39:27.378346+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -1972,18 +1972,18 @@
     },
     {
       "uniqname": "yiben",
-      "submitted_at": "2026-12-05T00:57:58.959892+00:00",
-      "library": "project312_opt2",
+      "submitted_at": "2026-12-05T01:34:27.721859+00:00",
+      "library": "project312",
       "cell": "mult4x4",
-      "dut_sha256": "5f47214ef612e198343175ca0017aa447c7b8383715a61151080c5535c0ebd0b",
+      "dut_sha256": "86cdc5abebf5aed06c729066552481d0f84d6caf841a858707756c9c5dcba32e",
       "passed": 256,
       "total": 256,
-      "average_power_w": 1.2087686839431599e-05,
-      "energy_per_operation_j": 1.20876868394316e-13,
-      "worst_output_settling_s": 9.018146939502484e-10,
-      "mos_gate_area_um2": 10.195199999999998,
-      "mos_finger_count": 456.0,
-      "objective_ed2a": 1.0022442295215106e-30,
+      "average_power_w": 1.327995222124909e-05,
+      "energy_per_operation_j": 1.327995222124909e-13,
+      "worst_output_settling_s": 8.086980660821825e-10,
+      "mos_gate_area_um2": 11.6928,
+      "mos_finger_count": 504.0,
+      "objective_ed2a": 1.0155185080940197e-30,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
