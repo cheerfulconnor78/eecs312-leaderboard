@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:28:22.135657+00:00",
+  "updated_at": "2026-12-05T03:30:18.847158+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -419,6 +419,23 @@
       "mos_gate_area_um2": 2.844000000000004,
       "mos_finger_count": 356.0,
       "objective_ed2a": 4.3899464511625665e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
+      "uniqname": "sidrdy",
+      "submitted_at": "2026-12-05T03:25:38.371912+00:00",
+      "library": "mult3s",
+      "cell": "Multiplier",
+      "dut_sha256": "528490e98a71875c995cc98f69598fb8240e417059b468269f5097561cb62934",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 5.147017698670303e-06,
+      "energy_per_operation_j": 5.1470176986703037e-14,
+      "worst_output_settling_s": 5.582581230472391e-10,
+      "mos_gate_area_um2": 2.7720000000000007,
+      "mos_finger_count": 332.0,
+      "objective_ed2a": 4.446507096013347e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
