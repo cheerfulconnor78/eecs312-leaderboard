@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:39:27.378346+00:00",
+  "updated_at": "2026-12-05T01:42:11.804864+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -339,18 +339,18 @@
     },
     {
       "uniqname": "ximingw",
-      "submitted_at": "2026-12-04T23:17:03.084313+00:00",
+      "submitted_at": "2026-12-05T01:40:17.165878+00:00",
       "library": "Project3_D4",
-      "cell": "mult44v3",
-      "dut_sha256": "88ff938d54717264bdcb78c526af7853d422825505a20901ed908c6528635737",
+      "cell": "mult44v6",
+      "dut_sha256": "192cd0277b862997535a3c180be51d1c61113dd840fc460e45cdb96d0330828f",
       "passed": 256,
       "total": 256,
-      "average_power_w": 4.697578853237316e-06,
-      "energy_per_operation_j": 4.697578853237316e-14,
-      "worst_output_settling_s": 5.693378538381041e-10,
-      "mos_gate_area_um2": 2.6856000000000013,
-      "mos_finger_count": 336.0,
-      "objective_ed2a": 4.089361716695427e-32,
+      "average_power_w": 4.704856157593526e-06,
+      "energy_per_operation_j": 4.704856157593526e-14,
+      "worst_output_settling_s": 5.666236971610452e-10,
+      "mos_gate_area_um2": 2.426400000000001,
+      "mos_finger_count": 300.0,
+      "objective_ed2a": 3.665204528609724e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
