@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:41:38.954118+00:00",
+  "updated_at": "2026-12-05T03:49:57.738942+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -623,6 +623,23 @@
           "submitted_at": "2026-12-01T23:17:49.496077+00:00"
         }
       }
+    },
+    {
+      "uniqname": "yoonseok",
+      "submitted_at": "2026-12-05T03:47:51.079553+00:00",
+      "library": "FinalProject",
+      "cell": "DaddaTreeMultiplier_v4",
+      "dut_sha256": "d18dceb3d70075ee19b7b7f1b1c265402d7225a6e4622a872ea7c3065add78cc",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 4.716556986365234e-06,
+      "energy_per_operation_j": 4.7165569863652346e-14,
+      "worst_output_settling_s": 7.390712257364083e-10,
+      "mos_gate_area_um2": 2.1168000000000005,
+      "mos_finger_count": 294.0,
+      "objective_ed2a": 5.453527422950157e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
     },
     {
       "uniqname": "hfghias",
@@ -1986,23 +2003,6 @@
           "submitted_at": "2026-11-24T23:51:30.005137+00:00"
         }
       }
-    },
-    {
-      "uniqname": "yoonseok",
-      "submitted_at": "2026-12-04T19:57:38.080441+00:00",
-      "library": "FinalProject",
-      "cell": "RippleCarryArrayMultiplier240",
-      "dut_sha256": "0f33e8bd3f94518a8d8a949e7f9f95a1ff775b4566f308bdd0b809c1e0131224",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 1.189765819489163e-05,
-      "energy_per_operation_j": 1.189765819489163e-13,
-      "worst_output_settling_s": 9.176386071753378e-10,
-      "mos_gate_area_um2": 7.603200000000002,
-      "mos_finger_count": 704.0,
-      "objective_ed2a": 7.6173034473883305e-31,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
     },
     {
       "uniqname": "danqihu",
