@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:07:30.661024+00:00",
+  "updated_at": "2026-12-05T02:24:48.224711+00:00",
   "entries": [
     {
       "uniqname": "iancao",
@@ -389,6 +389,23 @@
       "verified_by_ta": true
     },
     {
+      "uniqname": "cotalbot",
+      "submitted_at": "2026-12-05T02:22:40.349831+00:00",
+      "library": "design3",
+      "cell": "mult4x4_d3_fast",
+      "dut_sha256": "7bc7b18dd610560859365840734e81f03164cab2293b28fa95180278a0290b3e",
+      "passed": 256,
+      "total": 256,
+      "average_power_w": 4.663498303122388e-06,
+      "energy_per_operation_j": 4.663498303122389e-14,
+      "worst_output_settling_s": 5.964489189954616e-10,
+      "mos_gate_area_um2": 2.6064000000000016,
+      "mos_finger_count": 326.0,
+      "objective_ed2a": 4.3241365674941624e-32,
+      "objective_units": "J*s^2*um^2",
+      "verified_by_ta": true
+    },
+    {
       "uniqname": "gvu",
       "submitted_at": "2026-12-04T21:43:57.045167+00:00",
       "library": "Design3",
@@ -756,23 +773,6 @@
       "mos_gate_area_um2": 3.0816000000000012,
       "mos_finger_count": 412.0,
       "objective_ed2a": 6.938803151321972e-32,
-      "objective_units": "J*s^2*um^2",
-      "verified_by_ta": true
-    },
-    {
-      "uniqname": "cotalbot",
-      "submitted_at": "2026-12-04T03:20:51.557203+00:00",
-      "library": "design2",
-      "cell": "mult4x4-opt3",
-      "dut_sha256": "254cc051610efb8afcf45b6b2fefaf1fd50ae79f03f4732b59651375c7fc259b",
-      "passed": 256,
-      "total": 256,
-      "average_power_w": 5.507904085018541e-06,
-      "energy_per_operation_j": 5.507904085018542e-14,
-      "worst_output_settling_s": 6.383877169427252e-10,
-      "mos_gate_area_um2": 3.1032000000000033,
-      "mos_finger_count": 376.0,
-      "objective_ed2a": 6.965706635435187e-32,
       "objective_units": "J*s^2*um^2",
       "verified_by_ta": true
     },
